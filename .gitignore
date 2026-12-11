@@ -1,0 +1,36 @@
+# --- Never in the public repository (capstone brief, section 5) ---
+data_raw/
+notes/
+.venv/
+.venv-1/
+.env
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# --- Local environment files: Streamlit Cloud would pick uv.lock over
+# requirements.txt, and these pin Python 3.14 plus packages the site does not use.
+uv.lock
+pyproject.toml
+.python-version
+
+# --- Earlier coursework, not part of the website ---
+*.ipynb
+.ipynb_checkpoints/
+data_clean/hmda_*
+scripts/add_labels.py
+scripts/add_lender.py
+scripts/clean_dti_bucket.py
+scripts/clean_exempt.py
+output/hunt_sample.xlsx
+sources.md
+
+# --- Personal agent instructions ---
+CLAUDE.md
+.claude/
+
+# --- Python and OS clutter ---
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
