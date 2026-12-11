@@ -4,7 +4,7 @@ A Streamlit website that ranks U.S. counties by how well they fit a recent finan
 Built for the FINN 43203 Financial Data Analytics I capstone (Sam M. Walton College of Business,
 University of Arkansas), with an original 1980s "research station" theme.
 
-**Live site:** _link added after deployment_
+**Live site:** https://project-relocate-kb7r56fvvzwa9nter88u4v.streamlit.app/
 
 ## What the site does
 
